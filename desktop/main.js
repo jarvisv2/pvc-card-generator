@@ -1,6 +1,6 @@
 const { app, BrowserWindow, shell } = require('electron');
 
-const APP_URL = 'https://pvccardmakerpro.jv7.workers.dev/';
+const APP_URL = 'https://pvccardmakerpro.jv7.workers.dev';
 
 function createWindow() {
   const win = new BrowserWindow({
